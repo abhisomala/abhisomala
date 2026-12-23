@@ -1,16 +1,33 @@
-<h1 align="center">Abhijit Somala</h1>
-<p align="center">ML engineer. Cornell University. Ithaca NY / Richmond VA.</p>
+# Abhijit Somala
 
----
+**Cornell Engineering · ML Researcher & Founding Engineer**
 
-### Now
-- ML engineer at Focara (stealth EdTech startup). Cut pipeline latency from 900ms to 500ms.
-- Applied ML engineering lead, Virginia Tech NLP Research Lab. Leading a 10-person team.
-- Incoming @ Cornell
+I build machine learning systems for 3D physics simulation, accessibility and education. I'm interested in the intersection of applied ML research, model evaluation and reliable products.
 
-### Stack
-`Python` `PyTorch` `TensorFlow` `scikit-learn` `FastAPI` `TypeScript` `React` `Postgres`
+[Portfolio](https://abhijit-somala.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abhijitsomala)
 
----
+## What I'm working on
 
- [LinkedIn](https://www.linkedin.com/in/abhijitsomala) · [Portfolio](https://abhijit-somala.vercel.app/)
+- **CoMSAIL Lab, Cornell:** ML research on 3D diffusion models for turbulence simulation; reduced seam error from 74× to 1.07× the real-data reference across 64 test volumes.
+- **Stealth EdTech startup:** Founding engineer; reduced backend pipeline latency from 900 ms to 500 ms.
+- **Rebase Labs:** ML engineering and forward-deployed engineering.
+- **Armada:** Builder in Cornell's founder community.
+
+Previously, I led a 10-person applied ML team at Virginia Tech's NLP Research Lab and worked on AI data engineering at Nomic AI.
+
+## Selected work
+
+| Project | Focus |
+| --- | --- |
+| [OpenSight](https://github.com/abhisomala/OpenSight_GDGChallenge_2026) | Voice-first multi-agent accessibility assistant · GDG Solution Challenge 2026 |
+| [GuardRail](https://github.com/abhisomala/DellxNvidia-Hackaton) | Accessibility auditing and verified remediation prototype · Dell × NVIDIA hackathon finalist |
+| [Roll Sound, Take 3](https://github.com/abhisomala/evals_hackaton) | Evaluating multi-round AI voice direction and synchronization |
+| [Algae Bloom Detection](https://github.com/abhisomala/capstone) | Satellite imagery ML, measurement-backed labels and geographic holdouts |
+
+## Education & technical interests
+
+B.S. Operations Research and Engineering, Cornell University · Expected May 2029
+
+Applied ML · Agentic systems · Model evaluation · Data engineering · Human-centered AI
+
+Python, PyTorch, TensorFlow, scikit-learn, FastAPI, TypeScript, React and PostgreSQL.
