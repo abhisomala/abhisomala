@@ -19,10 +19,10 @@ Previously, I led a 10-person applied ML team at Virginia Tech's NLP Research La
 
 | Project | Focus |
 | --- | --- |
-| [OpenSight](https://github.com/abhisomala/OpenSight_GDGChallenge_2026) | Voice-first multi-agent accessibility assistant · GDG Solution Challenge 2026 |
-| [GuardRail](https://github.com/abhisomala/DellxNvidia-Hackaton) | Accessibility auditing and verified remediation prototype · Dell × NVIDIA hackathon finalist |
-| [Roll Sound, Take 3](https://github.com/abhisomala/evals_hackaton) | Evaluating multi-round AI voice direction and synchronization |
-| [Algae Bloom Detection](https://github.com/abhisomala/capstone) | Satellite imagery ML, measurement-backed labels and geographic holdouts |
+| [OpenSight](https://github.com/abhisomala/opensight-ai) | Voice-first multi-agent accessibility assistant · GDG on Campus Solution Challenge 2026 · Top 3 in North America |
+| [GuardRail](https://github.com/abhisomala/guardrail-a11y) | Accessibility auditing and verified remediation prototype · Dell × NVIDIA Hackathon 2026 · Finalist |
+| [Roll Sound, Take 3](https://github.com/abhisomala/voice-directability-benchmark) | Evals Hackathon 2026 · Multi-round AI voice direction and synchronization |
+| [Algae Bloom Detection](https://github.com/abhisomala/algal-bloom-detection) | Independent research / capstone, 2024–2025 · Satellite imagery ML and geographic holdouts |
 
 ## Education & technical interests
 
