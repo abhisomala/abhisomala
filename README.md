@@ -1,30 +1,33 @@
 # Abhijit Somala
 
-**Cornell University · Applied AI & ML Engineering**
+**Cornell Engineering · ML Researcher & Founding Engineer**
 
-I build machine learning systems and intelligent products, from research and evaluation to user-facing applications. I'm particularly interested in agentic systems, model reliability and ML infrastructure.
+I build machine learning systems for 3D physics simulation, accessibility and education. I'm interested in the intersection of applied ML research, model evaluation and reliable products.
 
 [Portfolio](https://abhijit-somala.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abhijitsomala)
 
+## What I'm working on
+
+- **CoMSAIL Lab, Cornell:** ML research on 3D diffusion models for turbulence simulation; reduced seam error from 74× to 1.07× the real-data reference across 64 test volumes.
+- **Stealth EdTech startup:** Founding engineer; reduced backend pipeline latency from 900 ms to 500 ms.
+- **Rebase Labs:** ML engineering and forward-deployed engineering.
+- **Armada:** Builder in Cornell's founder community.
+
+Previously, I led a 10-person applied ML team at Virginia Tech's NLP Research Lab and worked on AI data engineering at Nomic AI.
+
 ## Selected work
 
-| Project | What it explores |
+| Project | Focus |
 | --- | --- |
-| [OpenSight](https://github.com/abhisomala/OpenSight_GDGChallenge_2026) | Voice-first accessibility assistant with a multi-agent backend, browser automation and shared session context. |
-| [Roll Sound, Take 3](https://github.com/abhisomala/evals_hackaton) | Evaluating whether AI-generated voices retain successive directing notes while staying synchronized to video. |
-| [Algae Bloom Detection](https://github.com/abhisomala/capstone) | Satellite imagery ML with measurement-backed labels and geographic holdouts that expose generalization failures. |
-| [GuardRail](https://github.com/abhisomala/DellxNvidia-Hackaton) | Accessibility auditing and proposed remediation with separate verification gates. |
-| [Triage](https://github.com/abhisomala/triage-v5) | A severity-prioritized moderation queue for Reddit, built with Devvit. |
+| [OpenSight](https://github.com/abhisomala/OpenSight_GDGChallenge_2026) | Voice-first multi-agent accessibility assistant · GDG Solution Challenge 2026 |
+| [GuardRail](https://github.com/abhisomala/DellxNvidia-Hackaton) | Accessibility auditing and verified remediation prototype · Dell × NVIDIA hackathon finalist |
+| [Roll Sound, Take 3](https://github.com/abhisomala/evals_hackaton) | Evaluating multi-round AI voice direction and synchronization |
+| [Algae Bloom Detection](https://github.com/abhisomala/capstone) | Satellite imagery ML, measurement-backed labels and geographic holdouts |
 
-## Experience
+## Education & technical interests
 
-- Applied ML research at Cornell and ML engineering at Rebase Labs.
-- Led a 10-person applied ML engineering team at Virginia Tech's NLP Research Lab.
-- AI data engineering at Nomic AI, including embedding visualization and ETL.
-- Worked on an EdTech ML pipeline that reduced latency from 900 ms to 500 ms.
+B.S. Operations Research and Engineering, Cornell University · Expected May 2029
 
-## Technical interests
-
-Applied machine learning · Model evaluation · AI agents · Data engineering · Human-centered AI
+Applied ML · Agentic systems · Model evaluation · Data engineering · Human-centered AI
 
 Python, PyTorch, TensorFlow, scikit-learn, FastAPI, TypeScript, React and PostgreSQL.
